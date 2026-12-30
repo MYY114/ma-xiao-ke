@@ -1,0 +1,101 @@
+*{-webkit-tap-highlight-color:transparent}
+body{overscroll-behavior-y:none;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{scroll-behavior:auto}
+button,summary,label,nav{touch-action:manipulation;-webkit-user-select:none;user-select:none}
+button:active:not(:disabled){opacity:.78}
+button:focus:not(:focus-visible){outline:none}
+input[type=range]{min-height:34px}
+input,textarea{font-size:16px}
+dialog{max-height:88vh;overflow-y:auto;overscroll-behavior:contain}
+dialog .actions{align-items:stretch}
+dialog .actions button{min-height:43px}
+#toast{font-size:14px}
+code,pre,samp{font-family:monospace}
+body.softWrap pre{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word}
+body.softWrap .cl{padding-left:3.2ch;text-indent:-3.2ch}
+body.softWrap .cl:before{width:2ch;text-indent:0;margin-right:1.2ch}
+.codeHead button{min-height:32px}
+.codeHead{padding:6px 13px}
+.appInfo{text-align:center;font-size:12px;font-weight:500;color:#71839c;margin:20px auto 0}
+.chaptergrid .chapter .lessonRow{min-height:48px;font-size:15px}
+.headAction{border-radius:10px;display:flex;align-items:center;justify-content:center;height:40px}
+@media (max-width:760px) {
+ .container{width:92%}
+ .topbar{height:60px}
+ .topbar .iconBtn, .topbar .profile{width:39px;height:40px}
+ .tools{gap:10px}
+ nav{padding:7px 0 8px;box-shadow:0 -2px 12px #16234906}
+ nav button{min-height:49px;font-size:12px;gap:3px}
+ nav button svg{width:21px;height:21px}
+ .navsel svg{stroke-width:2.4}
+ .hero .start{font-size:14px;min-height:40px;padding:0 16px}
+ .hero h1{letter-spacing:-.35px}
+ .hero p{color:#264466}
+ .main,.home{padding-top:15px;padding-bottom:94px}
+ .meta span{line-height:1.55}
+ .courseCard .meta span{font-size:12px}
+ .courseCard .meta h3{font-size:18px}
+ .mycourses .courseCard{border-radius:16px}
+ .heading{min-height:33px}
+ .heading .link{min-height:35px}
+ .mycourses .coursesGrid{margin-top:10px}
+ .mycourses{margin-top:17px}
+ .today .topic .primary{min-height:41px}
+ .task{min-height:38px}
+ .tasks{gap:2px}
+ .weekstrip button{width:13%}
+ .primary, .outline, .actions .primary{min-height:44px}
+ .seg button,.choices button{min-height:36px}
+ .reading .intro,.question,.quiz p,.hint p{font-size:15px;line-height:1.8}
+ .reading article h1{line-height:1.5;font-size:20px}
+ .reading .quiz h3,.dailygrid h3{font-size:17px}
+ .bread{margin:0 0 12px;min-height:30px}
+ .bread button{min-height:32px}
+ .codeHead span{line-height:1.35}
+ .options{gap:10px}
+ .option{min-height:49px}
+ .quiz .actions{flex-wrap:wrap}
+ .quiz .actions button{flex:1 0 auto}
+ .quiz .actions button:only-child{width:100%}
+ .noteBox summary, .hint summary{min-height:27px}
+ .notelink{overflow:hidden}
+ .scheduled{min-height:38px}
+ .noteBox textarea{font-size:16px;height:154px;line-height:1.65}
+ .reading aside{display:none}
+ .lessonRow span{white-space:normal}
+ .titleblock h1{font-size:24px}
+ .tabs button{min-height:44px}
+ .tabs{justify-content:space-between;gap:8px}
+ .tabs button{flex:1 1 0}
+ .reading .codeHead .copy{gap:4px}
+ .reading .codeHead .row{gap:11px}
+ .choices.languages button{min-height:60px}
+ .listRow{min-height:59px}
+ .matrixrow{min-height:45px}
+ dialog{max-width:92vw}
+ .lab{max-width:95vw}
+ body.keyboard nav{display:none}
+ body.keyboard main{padding-bottom:24px}
+ .lab .output{max-height:25vh}
+}
+@media(max-width:359px){
+ .hero{padding-left:10px}
+ .hero h1{font-size:17px}
+ .hero .start{min-height:37px}
+ .tools{gap:6px}
+ .reading article,.answerCard,.daily article{padding:13px}
+ .reading .codeHead .copy{gap:3px}
+ .reading .codeHead .row{gap:7px}
+ .codeHead{padding:6px 9px}
+ .courseCard .meta span{font-size:11px}
+ .seg button{font-size:12px}
+ .chaptergrid .chapter .lessonRow{font-size:14px}
+}
+@supports not (width:min(50px,80px)){
+ .container{width:92%}
+ .hero{height:189px}
+ .hero h1{font-size:21px}
+ dialog{width:90%;max-width:490px}
+ .reading,.dailygrid,.planning{display:block}
+ .answerCard,.planning .week{margin-top:15px}
+}

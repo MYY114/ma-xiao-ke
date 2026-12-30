@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="learn" android:enabled="true" android:icon="@mipmap/ic_learn" android:shortcutShortLabel="@string/resume">
+        <intent android:action="app.mashangdao.study.LEARN" android:targetPackage="app.mashangdao.study" android:targetClass="app.mashangdao.study.StudyActivity"/>
+    </shortcut>
+    <shortcut android:shortcutId="daily" android:enabled="true" android:icon="@mipmap/ic_daily" android:shortcutShortLabel="@string/daily">
+        <intent android:action="app.mashangdao.study.DAILY" android:targetPackage="app.mashangdao.study" android:targetClass="app.mashangdao.study.StudyActivity"/>
+    </shortcut>
+</shortcuts>
